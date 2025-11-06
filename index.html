@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="hi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Jay Bhole Weather AI</title>
+    <meta name="theme-color" content="#6fb3ff" />
+    <link rel="preconnect" href="https://api.open-meteo.com" crossorigin>
+    <link rel="preconnect" href="https://geocoding-api.open-meteo.com" crossorigin>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <header class="app-header">
+        <div class="logo">?????</div>
+        <h1 class="title"><strong>Jay Bhole Weather AI</strong></h1>
+      </header>
+
+      <main class="main">
+        <section class="search">
+          <label for="city" class="sr-only">??? ?? ???</label>
+          <input id="city" type="text" inputmode="search" placeholder="??? ?? ??? ???? ???? (????: Varanasi)" autocomplete="off" />
+          <button id="getWeather" type="button" aria-label="Get Weather">Get Weather</button>
+        </section>
+
+        <section id="status" class="status" role="status" aria-live="polite"></section>
+
+        <section id="result" class="card hidden" aria-labelledby="result-title">
+          <h2 id="result-title" class="card-title">???? ?????</h2>
+          <div class="grid">
+            <div class="metric">
+              <div class="label">??????</div>
+              <div class="value" id="temp">?</div>
+            </div>
+            <div class="metric">
+              <div class="label">???</div>
+              <div class="value" id="humidity">?</div>
+            </div>
+            <div class="metric">
+              <div class="label">????? ?? ???????</div>
+              <div class="value" id="rain">?</div>
+            </div>
+          </div>
+          <div class="city-time" id="cityTime">?</div>
+          <div class="advice" id="advice">?</div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span>?? ?? ?? ??????</span>
+      </footer>
+    </div>
+
+    <script src="/script.js" defer></script>
+  </body>
+</html>
